@@ -1,6 +1,6 @@
-streamlit==1.31.0
-pandas==2.2.0
-matplotlib==3.8.2
-seaborn==0.13.2
-wordcloud==1.9.3
-scikit-learn==1.4.0
+streamlit
+pandas
+matplotlib
+seaborn
+wordcloud
+scikit-learn
